@@ -1,0 +1,85 @@
+.file-attachments {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.file-attachment {
+  max-width: 100%;
+}
+
+/* Image Attachment */
+.image-attachment {
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: hidden;
+  max-width: 300px;
+}
+
+.image-attachment img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: all 0.2s;
+}
+
+.image-attachment:hover img {
+  opacity: 0.9;
+  transform: scale(1.02);
+}
+
+/* File Attachment */
+.file-attachment-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.2s;
+  max-width: 300px;
+}
+
+.file-attachment-item:hover {
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.file-icon {
+  font-size: 24px;
+  flex-shrink: 0;
+}
+
+.file-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.file-name {
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.file-size {
+  font-size: 12px;
+  opacity: 0.7;
+  margin-top: 2px;
+}
+
+.file-download-icon {
+  font-size: 16px;
+  opacity: 0.6;
+}
+
+/* In own message (white background) */
+.own-message .file-attachment-item {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.own-message .file-attachment-item:hover {
+  background: rgba(255, 255, 255, 0.3);
+}

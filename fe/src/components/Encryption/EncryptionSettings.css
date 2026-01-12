@@ -1,0 +1,145 @@
+.btn-encryption {
+  width: 40px;
+  height: 40px;
+  border: none;
+  background: #f3f4f6;
+  border-radius: 8px;
+  font-size: 20px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-encryption.enabled {
+  background: #dcfce7;
+  color: #16a34a;
+}
+
+.btn-encryption.disabled {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.btn-encryption:hover {
+  transform: scale(1.05);
+}
+
+.encryption-not-supported {
+  padding: 8px 12px;
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #dc2626;
+  border-radius: 6px;
+  font-size: 12px;
+}
+
+.encryption-modal {
+  min-width: 500px;
+}
+
+.encryption-options {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.encryption-option {
+  padding: 20px;
+  border: 2px solid #e5e7eb;
+  border-radius: 12px;
+  background: white;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: left;
+}
+
+.encryption-option:hover {
+  border-color: #667eea;
+  background: #f9fafb;
+  transform: translateY(-2px);
+}
+
+.option-icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.option-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 8px;
+}
+
+.option-description {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.encryption-import,
+.encryption-export,
+.encryption-manage {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.encryption-import textarea,
+.encryption-export textarea {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #e5e7eb;
+  border-radius: 8px;
+  font-family: monospace;
+  font-size: 12px;
+  resize: vertical;
+}
+
+.success-message {
+  padding: 12px;
+  background: #dcfce7;
+  border: 1px solid #bbf7d0;
+  color: #16a34a;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.encryption-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px;
+  background: #f3f4f6;
+  border-radius: 8px;
+}
+
+.encryption-status .status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #16a34a;
+}
+
+.btn-danger {
+  padding: 12px 24px;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-danger:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 576px) {
+  .encryption-modal {
+    min-width: auto;
+    width: 95%;
+  }
+}
